@@ -4,6 +4,7 @@
 
 A browser-based interactive 3D car color simulator and paint configurator built with **Three.js** and **WebGL**. Rotate car models 360°, select individual parts and change paint colors in real time — no download or plugin needed.
 
+https://github.com/crisgea71/3d-car-color-simulator/raw/main/3dcar.mp4
 ---
 
 ## ✨ Features
